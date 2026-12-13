@@ -11,6 +11,12 @@
     },
     "pokemon:pokedex": {
       "textures": "textures/items/Pokedex"
+    },
+    "pokemon:soul_badge": {
+      "textures": "textures/items/soul_badge"
+    },
+    "pokemon:rainbow_badge": {
+      "textures": "textures/items/rainbow_badge"
     }
   }
 }
