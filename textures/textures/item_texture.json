@@ -3,11 +3,14 @@
   "texture_name": "atlas.items",
   "texture_data": {
     "pokemon:rattatac_egg": {
-      "textures": "textures/items/RattatacEgg.png"
+      "textures": "textures/items/RattatacEgg"
     },
     "pokemon:rattata_egg": {
-      "texture": "texture/items/RattataEgg.png"
+      "textures": "textures/items/RattataEgg"
 
+    },
+    "pokemon:pokedex": {
+      "textures": "textures/items/Pokedex"
     }
   }
 }
