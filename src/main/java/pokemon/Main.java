@@ -1,0 +1,34 @@
+package pokemon;
+
+import org.powernukkitx.plugin.PluginBase;
+import org.powernukkitx.registry.RegisterException;
+import org.powernukkitx.registry.Registries;
+import pokemon.Items.Oeuf.RattataOeuf;
+import pokemon.Items.Oeuf.RattatacOeuf;
+
+public class Main extends PluginBase {
+
+
+    public void onLoad() {
+        try {
+            Registries.ITEM.registerCustomItem(this, RattatacOeuf.class);
+            Registries.ITEM.registerCustomItem(this, RattataOeuf.class);
+        } catch (RegisterException e) {
+            throw new RuntimeException(e);
+        }
+
+
+    }
+
+    public void onEnable() {
+        getServer().getLogger().info("Pokemon Activééeéeéeée");
+    }
+
+    public void onDisable() {
+
+        getServer().getLogger().info("Pokemon desActibéeéeéeéeé");
+    }
+
+
+
+}
