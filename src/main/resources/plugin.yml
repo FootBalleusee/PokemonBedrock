@@ -1,0 +1,5 @@
+name: Pokemon
+version: 1.0.0
+author: FootBalleusee
+api: 3.0.0
+main: pokemon.Main
