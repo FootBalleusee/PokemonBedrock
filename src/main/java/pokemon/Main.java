@@ -5,6 +5,7 @@ import org.powernukkitx.registry.RegisterException;
 import org.powernukkitx.registry.Registries;
 import pokemon.Items.Oeuf.RattataOeuf;
 import pokemon.Items.Oeuf.RattatacOeuf;
+import pokemon.Items.Utils.Badge.Soul_badge;
 import pokemon.Items.Utils.Pokedex;
 
 public class Main extends PluginBase {
@@ -15,6 +16,7 @@ public class Main extends PluginBase {
             Registries.ITEM.registerCustomItem(this, RattatacOeuf.class);
             Registries.ITEM.registerCustomItem(this, RattataOeuf.class);
             Registries.ITEM.registerCustomItem(this, Pokedex.class);
+            Registries.ITEM.registerCustomItem(this, Soul_badge.class);
         } catch (RegisterException e) {
             throw new RuntimeException(e);
         }
