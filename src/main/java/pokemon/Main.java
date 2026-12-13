@@ -14,28 +14,25 @@ public class Main extends PluginBase {
 
     public void onLoad() {
         try {
-            
             Registries.ITEM.registerCustomItem(this, RattatacOeuf.class);
             Registries.ITEM.registerCustomItem(this, RattataOeuf.class);
             Registries.ITEM.registerCustomItem(this, Pokedex.class);
             Registries.ITEM.registerCustomItem(this, Soul_badge.class);
             Registries.ITEM.registerCustomItem(this, Rainbow_badge.class);
-
-            
-        } catch (RegisterException e) {
-            throw new RuntimeException(e);
+        } catch (RegisterException f) {
+            throw new RuntimeException(f);
         }
 
 
     }
 
     public void onEnable() {
-        getServer().getLogger().info("Pokemon Activééeéeéeée");
+        getServer().getLogger().info("Pokemon activééeéeéeée");
     }
 
     public void onDisable() {
 
-        getServer().getLogger().info("Pokemon desActibéeéeéeéeé");
+        getServer().getLogger().info("Pokemon desactibéeéeéeéeé");
     }
 
 
