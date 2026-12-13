@@ -1,0 +1,13 @@
+{
+  "resource_pack_name": "pokemon",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "pokemon:rattatac_egg": {
+      "textures": "textures/items/RattatacEgg.png"
+    },
+    "pokemon:rattata_egg": {
+      "texture": "texture/items/RattataEgg.png"
+
+    }
+  }
+}
