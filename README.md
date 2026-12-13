@@ -1,2 +1,2 @@
-# PokemonBedrock
-Pokemon in bedrock
+# Pokemon
+Pokemon in PowernukitX
