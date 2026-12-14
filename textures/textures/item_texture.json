@@ -3,23 +3,23 @@
   "texture_name": "atlas.items",
   "texture_data": {
     "rattatac_egg": {
-      "textures": "textures/items/RattatacEgg"
+      "textures": "textures/items/egg/RattatacEgg"
     },
     "rattata_egg": {
-      "textures": "textures/items/RattataEgg"
+      "textures": "textures/items/egg/RattataEgg"
 
     },
     "pokedex": {
-      "textures": "textures/items/Pokedex"
+      "textures": "textures/items/utils/Pokedex"
     },
     "soul_badge": {
-      "textures": "textures/items/soul_badge"
+      "textures": "textures/items/badge/soul_badge"
     },
     "rainbow_badge": {
-      "textures": "textures/items/rainbow_badge"
+      "textures": "textures/items/badge/rainbow_badge"
     },
     "volcano_badge": {
-      "textures": "textures/items/volcano_badge"
+      "textures": "textures/items/badge/volcano_badge"
     },
     "sinistertea": {
       "textures": "textures/items/Foods/sinister_tea"
