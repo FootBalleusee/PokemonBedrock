@@ -20,6 +20,9 @@
     },
     "volcano_badge": {
       "textures": "textures/items/volcano_badge"
+    },
+    "sinistertea": {
+      "textures": "textures/items/Foods/sinister_tea"
     }
   }
 }
