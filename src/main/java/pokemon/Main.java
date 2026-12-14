@@ -7,6 +7,7 @@ import pokemon.Items.Oeuf.RattataOeuf;
 import pokemon.Items.Oeuf.RattatacOeuf;
 import pokemon.Items.Utils.Badge.Rainbow_badge;
 import pokemon.Items.Utils.Badge.Soul_badge;
+import pokemon.Items.Utils.Badge.Volcano_badge;
 import pokemon.Items.Utils.Pokedex;
 
 public class Main extends PluginBase {
@@ -19,6 +20,7 @@ public class Main extends PluginBase {
             Registries.ITEM.registerCustomItem(this, Pokedex.class);
             Registries.ITEM.registerCustomItem(this, Soul_badge.class);
             Registries.ITEM.registerCustomItem(this, Rainbow_badge.class);
+            Registries.ITEM.registerCustomItem(this, Volcano_badge.class);
         } catch (RegisterException f) {
             throw new RuntimeException(f);
         }
@@ -27,12 +29,12 @@ public class Main extends PluginBase {
     }
 
     public void onEnable() {
-        getServer().getLogger().info("Pokemon activééeéeéeée");
+        getServer().getLogger().info("Pokemon Activééeéeéeée");
     }
 
     public void onDisable() {
 
-        getServer().getLogger().info("Pokemon desactibéeéeéeéeé");
+        getServer().getLogger().info("Pokemon desActibéeéeéeéeé");
     }
 
 
