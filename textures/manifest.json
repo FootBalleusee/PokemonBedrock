@@ -1,18 +1,17 @@
 {
   "format_version": 2,
   "header": {
-    "name": "PokemonBedrock",
-    "description": "Pack de PokemonBedrock",
-    "uuid":"e43f561a-90a4-6b16-f237-a666de2d4172",
-    "version": [1,0,0],
-    "min_engine_version": [1,21,0]
+    "name": "pokemon",
+    "description": "Textures",
+    "uuid": "e43f561a-90a4-6b16-f237-a666de2d4171",
+    "version": [1, 0, 2],
+    "min_engine_version": [1, 20, 0]
   },
   "modules": [
     {
-      "description": "Pack",
       "type": "resources",
-      "uuid": "e43f561a-90a4-6v1f-f237-a666de2d4112",
-      "version": [1,0,0]
+      "uuid": "e43f561a-91a4-4516-82a7-a6679e2d4172",
+      "version": [1, 0, 0]
     }
   ]
 }
