@@ -5,9 +5,7 @@ import org.powernukkitx.registry.RegisterException;
 import org.powernukkitx.registry.Registries;
 import pokemon.Items.Oeuf.RattataOeuf;
 import pokemon.Items.Oeuf.RattatacOeuf;
-import pokemon.Items.Utils.Badge.Rainbow_badge;
-import pokemon.Items.Utils.Badge.Soul_badge;
-import pokemon.Items.Utils.Badge.Volcano_badge;
+import pokemon.Items.Utils.Badge.*;
 import pokemon.Items.Utils.Foods.Sinister_tea;
 import pokemon.Items.Utils.Pokedex;
 
@@ -22,6 +20,11 @@ public class Main extends PluginBase {
             Registries.ITEM.registerCustomItem(this, Soul_badge.class);
             Registries.ITEM.registerCustomItem(this, Rainbow_badge.class);
             Registries.ITEM.registerCustomItem(this, Volcano_badge.class);
+            Registries.ITEM.registerCustomItem(this, Thunder_badge.class);
+            Registries.ITEM.registerCustomItem(this, Rising_badge.class);
+            Registries.ITEM.registerCustomItem(this, Cascade_badge.class);
+            Registries.ITEM.registerCustomItem(this, Marsh_badge.class);
+
 
             Registries.ITEM.registerCustomItem(this, Sinister_tea.class);
         } catch (RegisterException f) {

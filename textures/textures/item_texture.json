@@ -23,6 +23,22 @@
     },
     "sinistertea": {
       "textures": "textures/items/Foods/sinister_tea"
+    },
+    "thunder_badge": {
+      "textures": "textures/items/badge/thunder_badge"
+    },
+    "rinsing_badge": {
+      "texures": "textures/items/badge/rising_badge"
+    },
+    "marsh_badge": {
+      "textures": "textures/items/badge/marsh_badge"
+    },
+    "cascade_badge": {
+      "textures": "textures/items/badge/cascade_badge"
+    },
+    "boulder_badge": {
+      "textures": "textures/items/badge/boulder_badge"
     }
+
   }
 }
